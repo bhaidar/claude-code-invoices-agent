@@ -1,0 +1,22 @@
+# Output files
+output/
+logs/
+
+# System files
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
+
+# Local settings
+.claude/*.local.*
+
+# Temp files
+*.tmp
+*.log
+
+# Don't ignore example structure
+!output/.gitkeep
+!logs/.gitkeep

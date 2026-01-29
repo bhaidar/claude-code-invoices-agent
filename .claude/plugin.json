@@ -1,0 +1,18 @@
+{
+  "name": "invoice-processor",
+  "version": "1.0.0",
+  "description": "Parallel invoice processing plugin - extracts data from 1,009+ PDFs to normalized CSV",
+  "author": "Claude Code",
+  "commands": {
+    "process-invoices": {
+      "description": "Process all invoices in parallel (1 agent per PDF)",
+      "file": "commands/process-invoices.md"
+    }
+  },
+  "agents": {
+    "invoice-processor": {
+      "description": "Extracts invoice data from single PDF to CSV",
+      "file": "agents/invoice-processor.md"
+    }
+  }
+}

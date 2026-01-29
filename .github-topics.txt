@@ -1,0 +1,10 @@
+claude-code
+invoice-processing
+pdf-extraction
+parallel-processing
+csv-export
+document-processing
+automation
+data-extraction
+batch-processing
+claude-plugin

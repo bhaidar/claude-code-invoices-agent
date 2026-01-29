@@ -1,0 +1,1 @@
+🚀 Massively parallel invoice processing plugin for Claude Code. Extract structured data from 1,000+ PDF invoices to CSV in minutes using background agents (1 agent per PDF).
